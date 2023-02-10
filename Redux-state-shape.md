@@ -1,4 +1,5 @@
-`store = {
+```js
+store = {
   session: {},
   spots: {
     allSpots: {
@@ -14,6 +15,7 @@
       },
     },
   },
+  reviews: {
     spot: {
       [reviewId]: {
         reviewData,
@@ -35,6 +37,8 @@
         },
         ReviewImages: [imagesData],
       },
+      optionalOrderedList: [],
     },
   }
-`
+};
+```
