@@ -14,6 +14,11 @@ store = {
         ownerData,
       },
     },
+    userSpots: {
+    [spotId]: {
+        spotData,
+      },
+    },
   },
   reviews: {
     spot: {
